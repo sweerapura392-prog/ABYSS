@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abyss - a living AI desktop companion for Windows 11 | Free download</title>
+<meta name="description" content="Abyss is a free, offline desktop creature for Windows 11. An expressive animated face that watches your PC's health, reacts to your mouse, remembers locally and can chat through a local AI. No cloud, no telemetry.">
+<link rel="canonical" href="https://YOUR-DOMAIN/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="Abyss - a living desktop companion for Windows 11">
+<meta property="og:description" content="A glowing, expressive face that lives on your desktop. Offline, private, free.">
+<meta property="og:url" content="https://YOUR-DOMAIN/"><meta property="og:image" content="https://YOUR-DOMAIN/expressions.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#060a12">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Abyss","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 11","softwareVersion":"1.0.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free offline AI desktop companion with an expressive animated face, PC monitoring and optional local AI and voice.","url":"https://YOUR-DOMAIN/"}</script>
+<style>
+:root{--bg:#060a12;--deep:#0b1424;--line:#16324a;--cy:#35e6ff;--vi:#8a5cff;--tx:#d8f6ff;--dim:#8aa9ba;--face:#35e6ff;
+--head:"Bahnschrift","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;--body:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--cy)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.01em}h3{font-size:20px}
+p{margin:0 0 1em;max-width:64ch}.dim{color:var(--dim)}
+nav{position:sticky;top:0;z-index:9;background:rgba(6,10,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:28px;height:60px}
+.logo{font:700 22px var(--head);color:var(--tx);text-decoration:none;display:flex;gap:10px;align-items:center}
+nav a.l{color:var(--dim);text-decoration:none;font-size:15px}nav a.l:hover{color:var(--tx)}nav .sp{flex:1}
+.btn{display:inline-block;background:var(--cy);color:#02141c;font:600 16px var(--head);padding:13px 26px;border-radius:10px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#7ff0ff}.btn.s{padding:8px 16px;font-size:14px}
+.btn.g{background:none;color:var(--tx);border:1px solid var(--line)}.btn.g:hover{border-color:var(--cy);background:none}
+.hero{padding:72px 0 48px;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,78px);letter-spacing:-.025em;margin-bottom:22px}
+.hero p.lead{font-size:20px;color:#b9dcea}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 14px}
+.meta{font-size:14px;color:var(--dim)}
+.stage{position:relative;text-align:center}
+.stage svg{width:100%;max-width:470px;height:auto;filter:drop-shadow(0 0 40px rgba(53,230,255,.18))}
+.moods{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.moods button{background:var(--deep);color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font:14px var(--body);cursor:pointer}
+.moods button[aria-pressed=true],.moods button:hover{color:var(--tx);border-color:var(--cy)}
+.hint{font-size:13px;color:var(--dim);margin-top:10px}
+.stats{border-block:1px solid var(--line);background:var(--deep)}
+.stats .w{display:flex;gap:56px;flex-wrap:wrap;padding-block:22px}
+.stat b{display:block;font:600 34px var(--head);color:var(--tx);font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--dim)}
+section{padding:88px 0}section+section{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1.4fr;gap:56px}
+.list{display:grid;gap:0}
+.list>div{padding:20px 0;border-top:1px solid var(--line)}.list>div:first-child{border-top:0;padding-top:0}
+.list h3{margin-bottom:6px;color:var(--cy)}.list p{margin:0;color:#b9dcea}
+.shot{width:100%;border:1px solid var(--line);border-radius:14px;margin-top:32px;display:block}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 15px var(--head);color:var(--dim)}td:first-child{color:var(--tx);white-space:nowrap}td+td{color:#b9dcea}
+.tw{overflow-x:auto}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;max-width:760px}
+ol.steps li{counter-increment:s;padding:0 0 22px 56px;position:relative}
+ol.steps li:before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border:1px solid var(--cy);border-radius:50%;display:grid;place-items:center;font:600 16px var(--head);color:var(--cy)}
+code{background:var(--deep);border:1px solid var(--line);padding:2px 7px;border-radius:6px;font:14px Consolas,monospace;color:#9eeaff}
+details{border-top:1px solid var(--line);padding:18px 0;max-width:820px}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 19px var(--head);list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--cy);font-size:24px;line-height:1}details[open] summary:after{content:"\2212"}
+details p{margin:12px 0 0;color:#b9dcea}
+.dl{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.dl dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:15px}.dl dt{color:var(--dim)}.dl dd{margin:0;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--dim);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){.hero,.two,.dl{grid-template-columns:1fr}.hero{padding-top:40px}nav a.l{display:none}.stats .w{gap:32px}section{padding:60px 0}.dl{padding:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="logo" href="/"><img src="/favicon.svg" width="28" height="28" alt="">Abyss</a>
+<a class="l" href="#features">Features</a><a class="l" href="#reacts">Reactions</a><a class="l" href="#privacy">Privacy</a><a class="l" href="#install">Install</a><a class="l" href="#faq">FAQ</a><span class="sp"></span>
+<a class="btn s" href="#download">Download</a></div></nav>
+
+<header class="w hero">
+<div>
+<h1>A small creature that lives on your desktop.</h1>
+<p class="lead">Abyss is a glowing, expressive face that floats above your windows. It blinks, watches your cursor, notices when your PC runs hot, remembers what you tell it, and can talk through an AI that runs entirely on your computer.</p>
+<div class="cta"><a class="btn" href="#download">Download free for Windows</a><a class="btn g" href="#features">See what it does</a></div>
+<div class="meta">Version 1.0.0 &middot; Windows 11 &middot; Free &middot; Works offline &middot; No account, no telemetry</div>
+</div>
+<div class="stage">
+<svg id="face" viewBox="0 0 320 260" role="img" aria-label="Interactive Abyss face. Its eyes follow your cursor.">
+<defs><radialGradient id="eg" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".45" stop-color="var(--face)"/><stop offset="1" stop-color="var(--face)" stop-opacity=".75"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="var(--face)" stop-opacity=".2"/><stop offset="1" stop-color="var(--face)" stop-opacity="0"/></radialGradient>
+<clipPath id="cl"><ellipse id="cle" cx="102" cy="112" rx="30" ry="40"/></clipPath><clipPath id="cr"><ellipse id="cre" cx="218" cy="112" rx="30" ry="40"/></clipPath></defs>
+<ellipse cx="160" cy="130" rx="150" ry="125" fill="url(#halo)"/>
+<g stroke="var(--face)" stroke-linecap="round" fill="none"><path id="bl" stroke-width="6"/><path id="br" stroke-width="6"/></g>
+<ellipse id="el" cx="102" cy="112" rx="30" ry="40" fill="url(#eg)"/><ellipse id="er" cx="218" cy="112" rx="30" ry="40" fill="url(#eg)"/>
+<g clip-path="url(#cl)"><circle id="pl" r="14" fill="#04121c"/><circle id="hl" r="4" fill="#fff"/></g>
+<g clip-path="url(#cr)"><circle id="pr" r="14" fill="#04121c"/><circle id="hr" r="4" fill="#fff"/></g>
+<path id="mo" fill="#050f1a" stroke="var(--face)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="lidl" x="60" y="60" width="84" height="0" fill="var(--bg)"/><rect id="lidr" x="176" y="60" width="84" height="0" fill="var(--bg)"/>
+</svg>
+<div class="moods" role="group" aria-label="Change expression"></div>
+<div class="hint">Move your mouse. Click an expression. This is the real animation style.</div>
+</div>
+</header>
+
+<div class="stats"><div class="w">
+<div class="stat"><b id="sv">-</b><span>visits</span></div>
+<div class="stat"><b id="sd">-</b><span>downloads</span></div>
+<div class="stat"><b>25</b><span>hand-built expressions</span></div>
+<div class="stat"><b>0</b><span>bytes sent to the cloud</span></div>
+</div></div>
+
+<section id="features"><div class="w two">
+<div><h2>Not a widget. A presence.</h2><p class="dim" style="margin-top:18px">Everything is drawn live, so the face never repeats itself exactly. Blink timing, gaze and small idle movements are randomised, and its personality drifts with how you treat it.</p></div>
+<div class="list">
+<div><h3>An expressive, animated face</h3><p>25 expressions from relaxed to overstimulated, with eyelids, eyebrows, pupils that dilate, tears, blush and sweat. Transitions are spring-smoothed rather than switched.</p></div>
+<div><h3>It reacts to touch</h3><p>Click, double-click, hold, drag, shake and stroke its forehead to pet it. Poke it too often and it gets annoyed. Different parts of the face react differently.</p></div>
+<div><h3>It watches your PC</h3><p>CPU, GPU, RAM, disk, network and battery in real time, with a compact status panel. If a sensor isn't available it says so instead of guessing.</p></div>
+<div><h3>It has a personality</h3><p>Nine moods that change over time, seven presets (friendly, chaotic, sarcastic, shy, playful, mysterious, stoic), time-of-day behaviour and rare surprises. No AI needed.</p></div>
+<div><h3>It remembers, locally</h3><p>Facts you ask it to keep, in a database on your own disk. View, edit or delete every memory. Passwords and card numbers are refused.</p></div>
+<div><h3>Optional local AI and voice</h3><p>Connect Ollama for natural conversation and use push-to-talk with offline speech recognition. If you skip them, Abyss works exactly the same without them.</p></div>
+</div></div></section>
+
+<section id="expressions"><div class="w">
+<h2>Twenty-five faces, no emoji</h2><p class="dim" style="margin-top:14px">Every expression is a different combination of eyes, lids, brows and mouth, rendered with vector graphics at any size.</p>
+<img class="shot" src="/expressions.jpg" width="1500" height="975" loading="lazy" alt="Grid of all Abyss expressions including happy, sad, angry, surprised, sleepy, playful and dizzy">
+</div></section>
+
+<section id="reacts"><div class="w">
+<h2>It notices what your computer is doing</h2><p class="dim" style="margin:14px 0 28px">Thresholds are configurable and use hysteresis and cooldowns, so it never flickers or nags.</p>
+<div class="tw"><table><thead><tr><th>When</th><th>Abyss</th></tr></thead><tbody>
+<tr><td>CPU or GPU runs hot</td><td>Looks concerned, then sweats, then panics if it keeps climbing</td></tr>
+<tr><td>RAM nearly full</td><td>Worried, then overstimulated at critical levels</td></tr>
+<tr><td>Heavy GPU load or a game opens</td><td>Excited</td></tr>
+<tr><td>You open your code editor</td><td>Focused, and offers encouragement after long sessions</td></tr>
+<tr><td>Music or video is playing</td><td>Relaxed</td></tr>
+<tr><td>Battery low / plugged in</td><td>Worried / happy</td></tr>
+<tr><td>You step away</td><td>Gets sleepy, then falls asleep. It wakes when you return</td></tr>
+</tbody></table></div></div></section>
+
+<section id="privacy"><div class="w two">
+<div><h2>Private by design</h2><p class="dim" style="margin-top:18px">A companion that lives on your desktop should earn your trust. Abyss is built so you can check that it has.</p></div>
+<div class="list">
+<div><h3>Offline by default</h3><p>No telemetry, no accounts, no hidden requests. The only network code is the optional connection to Ollama on your own machine, and an explicit tool to download speech models when you ask.</p></div>
+<div><h3>It never watches what you type</h3><p>No keystroke hooks, no screenshots, no clipboard access. App awareness reads the name of the active program, not its contents.</p></div>
+<div><h3>You grant every sensitive permission</h3><p>Microphone, notifications and window titles are off until you turn them on, per app where relevant. A global privacy mode pauses everything at once.</p></div>
+<div><h3>Your data, your delete button</h3><p>Everything is stored in one local folder. One click erases it.</p></div>
+</div></div></section>
+
+<section id="install"><div class="w">
+<h2>Install in five minutes</h2><p class="dim" style="margin:14px 0 36px">Abyss 1.0 is distributed as a source package that runs on Python. A one-file .exe build script is included.</p>
+<ol class="steps">
+<li><b>Install Python 3.12 or newer</b> from python.org. Tick "Add python.exe to PATH".</li>
+<li><b>Download and extract</b> the zip below to a folder such as <code>C:\Abyss</code>.</li>
+<li><b>Double-click</b> <code>scripts\install.bat</code> and wait for "Done".</li>
+<li><b>Double-click</b> <code>scripts\run_abyss.bat</code>. Your creature appears in the bottom-right corner.</li>
+<li><b>Double-click the face</b> for its menu. To quit, choose Exit or use the tray icon.</li>
+</ol>
+<p class="dim" style="margin-top:12px">Optional: run LibreHardwareMonitor to enable CPU and GPU temperatures, install Ollama for local AI chat.</p>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2 style="margin-bottom:32px">Questions</h2>
+<details><summary>Is it really free?</summary><p>Yes. There is no payment, account or advertising.</p></details>
+<details><summary>Does it need the internet?</summary><p>No. Everything runs on your PC. The optional AI uses Ollama on your own machine and Abyss only accepts a local address for it.</p></details>
+<details><summary>Will it slow my computer down?</summary><p>It is designed to idle lightly: sensors run on a background thread at an interval you set, and database writes are batched. It animates at 30 frames per second by default; lower it in Settings if you like.</p></details>
+<details><summary>Which hardware does it work with?</summary><p>Windows 11. CPU, RAM, disk, network and battery work everywhere. GPU load needs an NVIDIA card; temperatures and fan speeds need LibreHardwareMonitor running. Unavailable sensors are shown as unavailable.</p></details>
+<details><summary>Is this version finished?</summary><p>Abyss 1.0.0 is an early release. The core was developed and tested with 90 automated tests, but Windows-specific features such as sensor access, autostart and notification access are still being verified on real machines. Expect rough edges and report anything you find.</p></details>
+<details><summary>How do I remove it?</summary><p>Choose Exit from its menu, delete the folder and delete <code>%APPDATA%\Abyss</code>. If you enabled Start with Windows, untick it in Settings first.</p></details>
+</div></section>
+
+<section id="download"><div class="w"><div class="dl">
+<div><h2>Download Abyss</h2><p class="dim" style="margin:14px 0 26px">Free for Windows 11. Python 3.12 or newer required.</p>
+<a class="btn" id="dlbtn" href="/download" download>Download Abyss 1.0.0</a></div>
+<dl><dt>Version</dt><dd>1.0.0</dd><dt>Size</dt><dd>148 KB</dd><dt>Platform</dt><dd>Windows 11</dd><dt>SHA-256</dt><dd><code>d58b10d6d3e041f8b033fff6c0879e683b07440c339c3ee093237fdd55de193a</code></dd></dl>
+</div></div></section>
+
+<footer><div class="w"><div>&copy; <span id="yr"></span> Abyss. Made to live quietly on your desktop.</div><div>No cookies &middot; No tracking &middot; Counters count totals only</div></div></footer>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),NS="http://www.w3.org/2000/svg";
+$("#yr").textContent=new Date().getFullYear();
+// ---- live counters (server-side; shows "-" if the counter server is not reachable)
+const fmt=n=>n.toLocaleString("en-US");
+function show(el,n){if(typeof n!=="number")return;const t0=performance.now(),d=900,red=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ (function f(t){const p=red?1:Math.min(1,(t-t0)/d);el.textContent=fmt(Math.round(n*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)})(t0)}
+async function stats(){try{const r=await fetch("/api/stats",{cache:"no-store"});if(!r.ok)return;const j=await r.json();show($("#sv"),j.visits);show($("#sd"),j.downloads)}catch(e){}}
+(async()=>{try{if(!sessionStorage.getItem("abyss_hit")){sessionStorage.setItem("abyss_hit","1");await fetch("/api/hit",{method:"POST"})}}catch(e){}stats()})();
+$("#dlbtn").addEventListener("click",()=>setTimeout(stats,1500));
+// ---- interactive face
+const P={neutral:{o:1,c:.15,m:0,w:.5,b:0,t:0,k:[53,230,255],sq:0},happy:{o:.9,c:.85,m:.15,w:.6,b:.25,t:0,k:[53,230,255],sq:.25},
+surprised:{o:1.3,c:0,m:.6,w:.22,b:1,t:0,k:[170,240,255],sq:0},angry:{o:.8,c:-.5,m:0,w:.55,b:-.3,t:.9,k:[255,60,80],sq:.3},
+sleepy:{o:.4,c:0,m:.12,w:.3,b:-.3,t:0,k:[100,160,255],sq:.35},laughing:{o:.35,c:1,m:1,w:.75,b:.6,t:0,k:[53,230,255],sq:0}};
+const names=Object.keys(P),cur={...P.neutral,k:[...P.neutral.k]};let tgt=P.neutral,mx=0,my=0,gx=0,gy=0,blink=0,nextB=performance.now()+2500;
+const bar=$(".moods");names.forEach((n,i)=>{const b=document.createElement("button");b.textContent=n[0].toUpperCase()+n.slice(1);b.setAttribute("aria-pressed",i==0);
+ b.onclick=()=>{tgt=P[n];bar.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};bar.appendChild(b)});
+addEventListener("pointermove",e=>{const r=$("#face").getBoundingClientRect();mx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/600));my=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/400))});
+const red=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function mouth(c,m,w){const hw=68*w,x0=160-hw,x1=160+hw,ey=130+56-c*9,cu=130+56+c*24;
+ return m>.06?`M${x0} ${ey}Q160 ${cu} ${x1} ${ey}Q160 ${cu+m*55} ${x0} ${ey}Z`:`M${x0} ${ey}Q160 ${cu} ${x1} ${ey}`}
+function brow(side,b,t,asy){const ex=160+side*58,y=130-18-40-16-b*15,ix=ex-side*26,ox=ex+side*26;
+ return `M${ix} ${y+t*14}Q${ex} ${y-5+t*4} ${ox} ${y-t*6}`}
+let last=performance.now();
+function frame(now){const dt=Math.min(.05,(now-last)/1e3);last=now;const k=1-Math.exp(-dt*9);
+ for(const a of["o","c","m","w","b","t","sq"])cur[a]+=(tgt[a]-cur[a])*k;for(let i=0;i<3;i++)cur.k[i]+=(tgt.k[i]-cur.k[i])*k;
+ if(!red&&now>nextB){blink=1;nextB=now+2200+Math.random()*3800}blink=Math.max(0,blink-dt*7);
+ const open=cur.o*(1-.97*Math.sin(Math.min(1,blink)*Math.PI));
+ gx+=(mx-gx)*Math.min(1,dt*10);gy+=(my-gy)*Math.min(1,dt*10);
+ const f=$("#face");f.style.setProperty("--face",`rgb(${cur.k.map(Math.round)})`);
+ const ry=Math.max(1.5,40*open);
+ [["l",-1],["r",1]].forEach(([s,side])=>{const cx=160+side*58,cy=112;
+  for(const id of["e"+s,"c"+s+(s=="l"?"e":"e")]){const e=$("#"+id);if(e){e.setAttribute("ry",ry);e.setAttribute("cx",cx)}}
+  const px=cx+gx*14,py=cy+gy*12*Math.min(1,open);$("#p"+s).setAttribute("cx",px);$("#p"+s).setAttribute("cy",py);$("#p"+s).setAttribute("r",9+open*5);
+  $("#h"+s).setAttribute("cx",px-4);$("#h"+s).setAttribute("cy",py-4);
+  $("#b"+s).setAttribute("d",brow(side,cur.b,cur.t));
+  const lid=$("#lid"+s);lid.setAttribute("height",Math.max(0,cur.sq*80*(open>.3?1:0)));lid.setAttribute("y",60);});
+ $("#mo").setAttribute("d",mouth(cur.c,cur.m,cur.w));
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+})();
+</script>
+</body></html>
