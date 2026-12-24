@@ -10,7 +10,11 @@ from urllib.parse import urlparse
 
 BASE = Path(__file__).resolve().parent
 SITE, DOWNLOADS, DATA = BASE / "site", BASE / "downloads", BASE / "data"
-FILE = DOWNLOADS / "Abyss-1.0.0-windows.zip"
+FILE = DOWNLOADS / "Abyss-Setup-1.0.0.exe"
+# Big installers can't be committed through GitHub's web uploader (25 MB limit). Host the .exe on a GitHub Release
+# and the server counts the click, then redirects there. Override with the DOWNLOAD_URL environment variable.
+DOWNLOAD_URL = os.environ.get("DOWNLOAD_URL",
+    "https://github.com/sweerapura392-prog/abyss-app/releases/download/v1.0.0/Abyss-Setup-1.0.0.exe")
 SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
 TRUST_PROXY = os.environ.get("TRUST_PROXY") == "1"
 LOCK = threading.Lock()
@@ -91,13 +95,23 @@ class H(BaseHTTPRequestHandler):
                 body = json.dumps({"visits": STATS["visits"], "downloads": STATS["downloads"]}).encode()
             return self.send(200, body, "application/json", {"Cache-Control": "no-store"})
         if path == "/download":
-            if not FILE.exists():
-                return self.send(404, b"Download not available yet.")
             if self.command == "GET":
                 count("downloads", self.client(), DL_WINDOW)
-            data = FILE.read_bytes()
-            return self.send(200, data, "application/zip",
-                             {"Content-Disposition": f'attachment; filename="{FILE.name}"'})
+            if not FILE.exists():                      # hosted copy: count, then redirect
+                if not DOWNLOAD_URL:
+                    return self.send(404, b"Download not available yet.")
+                return self.send(302, b"", extra={"Location": DOWNLOAD_URL, "Cache-Control": "no-store"})
+            size = FILE.stat().st_size
+            self.send_response(200)
+            self.send_header("Content-Type", "application/octet-stream")
+            self.send_header("Content-Length", str(size))
+            self.send_header("Content-Disposition", f'attachment; filename="{FILE.name}"')
+            self.end_headers()
+            if self.command != "HEAD":
+                with open(FILE, "rb") as fh:           # streamed in chunks: low memory use
+                    while chunk := fh.read(65536):
+                        self.wfile.write(chunk)
+            return
         rel = "index.html" if path in ("", "/") else path.lstrip("/")
         f = (SITE / rel).resolve()
         if SITE.resolve() not in f.parents or not f.is_file():
